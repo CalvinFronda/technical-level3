@@ -18,14 +18,7 @@ const products = [
     price: 43,
     description:
       "Experience next-level computing with our ultra-slim laptop, featuring a stunning display illuminated by ambient lighting. This high-performance machine is perfect for both work and play, delivering powerful processing in a sleek, portable design. The vibrant colors add a touch of personality to your tech collection, making it as stylish as it is functional.",
-    category: {
-      id: 2,
-      name: "Electronics",
-      slug: "electronics",
-      image: "https://i.imgur.com/ZANVnHE.jpeg",
-      creationAt: "2026-02-06T07:46:10.000Z",
-      updatedAt: "2026-02-06T07:46:10.000Z",
-    },
+    category: "Electronics",
     images: [
       "https://i.imgur.com/OKn1KFI.jpeg",
       "https://i.imgur.com/G4f21Ai.jpeg",

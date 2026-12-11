@@ -18,11 +18,7 @@ const product = {
   title: "Handmade Fresh Table",
   price: 687,
   description: "Andy shoes are designed to keeping in...",
-  category: {
-    id: 5,
-    name: "Others",
-    image: "https://placehold.co/600x400",
-  },
+  category: "Others",
   images: [
     "https://placehold.co/600x400?text=Image+1",
     "https://placehold.co/600x400?text=Image+2",
@@ -62,7 +58,7 @@ export const ProductDetails = () => {
         <Grid.Col span={{ base: 12, md: 6 }}>
           <Group justify="space-between" align="center">
             <Badge size="lg" variant="filled" color="blue">
-              {product.category.name}
+              {product.category}
             </Badge>
             <Text size="xl" fw={700} c="blue">
               ${product.price}
