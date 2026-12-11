@@ -20,7 +20,7 @@ The tech uses **React**, **TypeScript**, **Vite**, **TanStack Query**, **TanStac
 ### Requirements
 
 **Your task is to wire up the  Product Details and Product List page with real data.**
-1.  **Complete the fetchProducts**: hook to get all the products from the api and call it in the `ProductList` component
+1.  **Complete the fetchProducts**: in services/api.ts. Replace the hardcoded `products` array and use this method gets data from the api and display it on the page. This method is used in `hooks/useProducts`
 2.  **Read Route Params**: Get the product `id` from the URL.
 3.  **Fetch single product data**: Replace the hardcoded `product` object in `src/components/ProductDetails.tsx` with real data fetched from the API.
 4.  **Loading & Error**: Handle loading and error states (e.g., product not found).
@@ -28,9 +28,9 @@ The tech uses **React**, **TypeScript**, **Vite**, **TanStack Query**, **TanStac
 
 ## API Info
 
--   **API DOCS** `https://fakeapi.platzi.com/en/rest/products/`
--   **List**: `GET https://api.escuelajs.co/api/v1/products` (Already implemented in `useProducts`)
--   **Single**: `GET https://api.escuelajs.co/api/v1/products/:id`
+-   **API DOCS** `https://dummyjson.com/docs/products/`
+-   **List**: `GET https://dummyjson.com/docs/products#products-all` 
+-   **Single**: `GET https://dummyjson.com/docs/products#products-single`
 
 ## Guidelines
 
