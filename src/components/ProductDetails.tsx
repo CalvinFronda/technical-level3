@@ -10,10 +10,11 @@ import {
   Title,
 } from "@mantine/core";
 import { IconArrowLeft } from "@tabler/icons-react";
-import { Link } from "@tanstack/react-router";
+import { Link, useParams } from "@tanstack/react-router";
+import { useProductById } from "../hooks/useProductById";
 
 // Hardcoded data for demonstration
-const product = {
+const defaultProduct = {
   id: 1,
   title: "Handmade Fresh Table",
   price: 687,
@@ -28,8 +29,11 @@ const product = {
 
 export const ProductDetails = () => {
   // TODO: Get product ID from URL
-
+  const { id } = useParams({ from: "/products/$id" });
   // TODO: Fetch product details
+
+  const { data } = useProductById(id);
+  const product = data || defaultProduct;
 
   return (
     <Container my="md">
